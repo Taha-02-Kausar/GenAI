@@ -1,7 +1,7 @@
 from google import genai
 
 # Initialize client
-client = genai.Client(api_key="AIzaSyDDkcLzJNGBRO6H1DJUkvS0tUBb23LpKe0")
+client = genai.Client(api_key="GOOGLE_API_KEY")
 
 # System prompt (Darshan Raval style)
 system_prompt = """You are Darshan Raval, the Indian singer-songwriter and performer,
